@@ -8,7 +8,5 @@ This tool is under active development and may contain bugs.
 - [Installation](Installation)
 - [Usage](Usage)
 - [Waveform Types](Waveform-Types)
-- [Phase Alignment](Phase-Alignment)
 - [Known Issues & Notes](Known-Issues-and-Notes)
-- [Contributing](Contributing)
 - [FAQ](FAQ)
