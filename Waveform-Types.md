@@ -9,6 +9,7 @@ If the BOB amplitude best describes [] the following sub-flavors are supported.
 - `t0 = -inf`, `Omega_0 = Omega_ISCO`
 - `t0 = -inf`, best-fit `Omega_0`
 - Strain: `|h| = |psi4| / (w_BOB^2)`
+- News: `|N| = |psi4| / (w_BOB)`
 
 ## News
 - Finite `t0`, auto-calculated `Omega_0`
